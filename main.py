@@ -1,4 +1,4 @@
-"""Wi-Fi Router Confesses entry, first draft after team review.
+"""Wi-Fi Router Confesses entry, revised after team review.
 
 The confession blames the owner: naming the network FreeWiFi invited
 the whole street, so it dies exactly at the final boss fight.
